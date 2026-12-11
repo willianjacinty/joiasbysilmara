@@ -16,5 +16,12 @@
     "image": "/uploads/168_5176_produto2-1.jpg",
     "image_back": "/uploads/168_5176_produto.jpg",
     "visible": true
+  },
+  {
+    "name": "Brinco Argola Gancho",
+    "category": "Brincos",
+    "price": 79,
+    "image": "/uploads/168_5126_produto.jpg",
+    "visible": true
   }
 ]
