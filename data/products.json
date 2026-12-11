@@ -18,11 +18,19 @@
     "visible": true
   },
   {
+    "reference": "SM-10502",
     "name": "Brinco Argola Gancho",
     "category": "Brincos",
     "price": 79,
     "image": "/uploads/168_5126_produto.jpg",
-    "visible": true,
-    "reference": "SM-10502"
+    "visible": true
+  },
+  {
+    "name": "Br Arg. Coração Cristal",
+    "category": "Brincos",
+    "price": 79,
+    "image": "/uploads/168_4770_produto.jpg",
+    "plating": "Dourado",
+    "visible": true
   }
 ]
