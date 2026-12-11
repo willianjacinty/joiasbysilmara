@@ -31,8 +31,7 @@
     "price": 79,
     "image": "/uploads/168_4770_produto.jpg",
     "plating": "Dourado",
-    "visible": true,
-    "reference": "SM-10504"
+    "visible": true
   },
   {
     "name": "Colar menino Cristal M",
@@ -40,7 +39,13 @@
     "price": 179,
     "image": "/uploads/168_4461_produto.jpg",
     "plating": "Dourado",
-    "visible": true,
-    "reference": "SM-10505"
+    "visible": true
+  },
+  {
+    "name": "Colar Duplo",
+    "category": "Colares",
+    "price": 199,
+    "image": "/uploads/168_3538_produto.jpg",
+    "visible": true
   }
 ]
