@@ -18,6 +18,10 @@ content:
           values: [Brincos, Anéis, Colares, Pulseiras, Tornozeleiras, Conjuntos]
       - {name: price, label: Preço, type: number, required: true}
       - {name: image, label: Foto principal, type: image}
+      - {name: image_back, label: Foto adicional 2, type: image}
+      - {name: image_side, label: Foto adicional 3, type: image}
+      - {name: image_detail, label: Foto adicional 4, type: image}
+      - {name: image_extra, label: Foto adicional 5, type: image}
       - {name: description, label: Descrição, type: text}
       - {name: plating, label: Banho, type: string}
       - {name: material, label: Material, type: string}
