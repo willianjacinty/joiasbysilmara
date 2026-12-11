@@ -31,7 +31,14 @@
     "price": 79,
     "image": "/uploads/168_4770_produto.jpg",
     "plating": "Dourado",
-    "visible": true,
-    "reference": "SM-10503"
+    "visible": true
+  },
+  {
+    "name": "Colar menino Cristal M",
+    "category": "Colares",
+    "price": 179,
+    "image": "/uploads/168_4461_produto.jpg",
+    "plating": "Dourado",
+    "visible": true
   }
 ]
