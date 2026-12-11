@@ -22,6 +22,7 @@
     "category": "Brincos",
     "price": 79,
     "image": "/uploads/168_5126_produto.jpg",
-    "visible": true
+    "visible": true,
+    "reference": "SM-10502"
   }
 ]
