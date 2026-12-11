@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "reference": "001",
+    "name": "Brinco Folha Duo",
+    "category": "Brincos",
+    "price": 99,
+    "image": "/uploads/168_5942_produto.jpg",
+    "visible": true
+  }
+]
