@@ -1,0 +1,48 @@
+name: Referencias automaticas
+on:
+  push:
+    branches: [main]
+    paths: ['data/products.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: product-references
+  cancel-in-progress: false
+jobs:
+  assign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Atribuir referencias
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          p = pathlib.Path('data/products.json')
+          c = pathlib.Path('data/reference-counter.json')
+          products = json.loads(p.read_text())
+          last = max(10500, json.loads(c.read_text())['last'])
+          for item in products:
+              ref = str(item.get('reference') or '')
+              if re.fullmatch(r'SM-[0-9]+', ref):
+                  last = max(last, int(ref[3:]))
+          seen = set()
+          for item in products:
+              ref = str(item.get('reference') or '')
+              if not re.fullmatch(r'SM-[0-9]+', ref) or ref in seen:
+                  last += 1
+                  ref = f'SM-{last}'
+                  item['reference'] = ref
+              seen.add(ref)
+          p.write_text(json.dumps(products, ensure_ascii=False, indent=2)+'\n')
+          c.write_text(json.dumps({'last':last})+'\n')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json data/reference-counter.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atribui referencias automaticas"
+            git push origin HEAD:main
+          fi
