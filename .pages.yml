@@ -9,7 +9,7 @@ content:
     format: json
     list: true
     fields:
-      - {name: reference, label: Referência, type: string, required: true}
+      - {name: reference, label: 'Referência (gerada automaticamente após salvar)', type: string, required: false}
       - {name: name, label: Nome da peça, type: string, required: true}
       - name: category
         label: Categoria
