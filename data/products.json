@@ -31,6 +31,7 @@
     "price": 79,
     "image": "/uploads/168_4770_produto.jpg",
     "plating": "Dourado",
-    "visible": true
+    "visible": true,
+    "reference": "SM-10503"
   }
 ]
