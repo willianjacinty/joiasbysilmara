@@ -1,0 +1,26 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: products
+    label: Produtos
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - {name: reference, label: Referência, type: string, required: true}
+      - {name: name, label: Nome da peça, type: string, required: true}
+      - name: category
+        label: Categoria
+        type: select
+        options:
+          values: [Brincos, Anéis, Colares, Pulseiras, Tornozeleiras, Conjuntos]
+      - {name: price, label: Preço, type: number, required: true}
+      - {name: image, label: Foto principal, type: image}
+      - {name: description, label: Descrição, type: text}
+      - {name: plating, label: Banho, type: string}
+      - {name: material, label: Material, type: string}
+      - {name: size, label: Tamanho, type: string}
+      - {name: stock, label: Quantidade em estoque, type: number}
+      - {name: visible, label: Mostrar no site, type: boolean, default: true}
