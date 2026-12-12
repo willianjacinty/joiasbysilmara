@@ -2,7 +2,11 @@
   "name": "silmare",
   "compatibility_date": "2026-12-11",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
   },
   "d1_databases": [
     {
@@ -10,5 +14,6 @@
       "database_name": "silmare-db",
       "database_id": "42d5d004-7f90-4c72-9bd1-53ad7ae7e71f"
     }
-  ]
+  ],
+  "main": "worker.js"
 }
