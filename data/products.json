@@ -26,29 +26,36 @@
     "visible": true
   },
   {
+    "reference": "SM-10506",
     "name": "Br Arg. Coração Cristal",
     "category": "Brincos",
     "price": 79,
     "image": "/uploads/168_4770_produto.jpg",
     "plating": "Dourado",
-    "visible": true,
-    "reference": "SM-10506"
+    "visible": true
   },
   {
+    "reference": "SM-10507",
     "name": "Colar menino Cristal M",
     "category": "Colares",
     "price": 179,
     "image": "/uploads/168_4461_produto.jpg",
     "plating": "Dourado",
-    "visible": true,
-    "reference": "SM-10507"
+    "visible": true
   },
   {
+    "reference": "SM-10508",
     "name": "Colar Duplo",
     "category": "Colares",
     "price": 199,
     "image": "/uploads/168_3538_produto.jpg",
-    "visible": true,
-    "reference": "SM-10508"
+    "visible": true
+  },
+  {
+    "name": "Teste brinco ",
+    "category": "Brincos",
+    "price": 99,
+    "image": "/uploads/45EC3D9E-3A38-4D7B-8F11-BDAD9863AB12.png",
+    "visible": true
   }
 ]
