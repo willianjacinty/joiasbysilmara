@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "SILMÁRE",
+  "short_name": "SILMÁRE",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4e8d4",
+  "theme_color": "#f4e8d4",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
